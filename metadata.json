@@ -1,0 +1,6 @@
+{
+  "name": "Shruti Physics Classes",
+  "description": "Official website of Shruti Physics Classes, Gohana. Offering premier, interactive physics education for Class 11, 12, JEE, and NEET.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
